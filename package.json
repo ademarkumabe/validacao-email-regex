@@ -1,0 +1,16 @@
+{
+  "name": "validacao-email-regex",
+  "version": "1.0.0",
+  "description": "Validador acadêmico de e-mails com expressão regular",
+  "main": "validator.js",
+  "scripts": {
+    "test": "node testes/run-tests.js",
+    "validate": "node validator.js"
+  },
+  "keywords": ["email", "regex", "validator", "academic", "javascript"],
+  "author": "Ademar Mitsuo Kumabe Junior",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

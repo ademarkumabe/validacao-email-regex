@@ -1,0 +1,21 @@
+# Pastas e arquivos de dependências (mesmo que não use agora)
+node_modules/
+
+# Logs e arquivos de debug do Node.js/npm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Pastas de build (opcional, mas bom incluir)
+dist/
+build/
+
+# Arquivos temporários ou de backup
+*.tmp
+*.bak
+*~
+
+# Arquivos de IDE/editores (opcional, mas comum)
+.vscode/
+*.swp
+*.swo
